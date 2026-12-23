@@ -7,7 +7,7 @@ try:
     db = mysql.connector.connect(
         host="localhost",
         user="root",
-        password="Krish444&00",
+        password="Unknown",
         database="hotel_db",
         auth_plugin="mysql_native_password"  # ✅ Ensures compatibility
     )
